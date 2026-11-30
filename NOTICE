@@ -9,3 +9,8 @@ It does not vendor dagztagz-hypothesis-engine, Dagz-Scaffold, or vesper-runtime.
 
 The program reads files the operator passes on the command line.
 It does not import those projects.
+
+Intended use (statement of intent, not a license change):
+This software is offered for defensive research, authorized testing, and
+education. See DISCLAIMER.md and RESPONSIBLE_USE.md. Those notices do not
+restrict the license of this repository and are not a field-of-use limitation.

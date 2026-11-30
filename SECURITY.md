@@ -39,3 +39,22 @@ That is the compliance posture: data minimization and local processing. It is an
 ## Out of scope
 
 This program is not a defense against someone who can already read the operator's files, against root, or against a disk image taken while the process is running. In particular, the scorer key is a shared secret: an agent that can read it (for example because it runs under the same operating-system account as the scorer) can attest a forged `score-result.json`. Keep agents on a different account from the key. Unlink does not wipe free space.
+
+## How to report a vulnerability or misuse
+
+### Preferred: GitHub private vulnerability reporting
+
+1. Open https://github.com/DagzTagz/vesper-bind
+2. Security, then Advisories, then Report a vulnerability
+3. Direct link: https://github.com/DagzTagz/vesper-bind/security/advisories/new
+
+Do not open a public issue that contains a private key, a working proof, or a live credential.
+
+### Alternative: private email already used by the sister repos
+
+If you cannot use GitHub Advisories, email **dagztagz369@proton.me** with the subject `[SECURITY] vesper-bind` or `[MISUSE] vesper-bind`. That address is already published in the Dagz-Scaffold, vesper-runtime, and dagztagz-hypothesis-engine security policies.
+
+## Report misuse
+
+If you believe this software is being used to attack systems the operator is not authorized to use, report it privately through the channels above.
+

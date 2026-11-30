@@ -1,3 +1,5 @@
+# Authorized use only: defensive research, authorized testing, and education.
+# See RESPONSIBLE_USE.md. This header is a statement of intent, not a license change.
 """Console script for vesper-bind. Local files only."""
 
 from __future__ import annotations
