@@ -6,6 +6,14 @@ Unofficial DagzTagz command-line program. Not an xAI, SpaceXAI, or Grok product.
 
 vesper-bind does not call Grok and does not train a model.
 
+## Authorized use
+
+This project is for **defensive research**, **authorized testing**, and **education**. Use it only on systems, data, and accounts you are allowed to use. It is not a tool for unauthorized scanning, exploitation, or attacks.
+
+A short list of what is and is not allowed is in [RESPONSIBLE_USE.md](RESPONSIBLE_USE.md). That document is a statement of intent. It does not change the [LICENSE](LICENSE). You remain free to use, copy, modify, and share this software under that license.
+
+**Report misuse or a vulnerability** privately through [GitHub Security Advisories](SECURITY.md). Do not open a public issue that contains a working proof or a secret.
+
 ## What this is
 
 You already have two pieces of work on your own computer. One is a hypothesis file: JSON that [dagztagz-hypothesis-engine](https://github.com/DagzTagz/dagztagz-hypothesis-engine) has already written. The other is a Dagz-Scaffold run directory: a folder from [Dagz-Scaffold](https://github.com/DagzTagz/Dagz-Scaffold) that holds the plan, the evidence, the critic, and the score. vesper-bind reads those files. When both pass the checks on this page, it writes one receipt.
@@ -208,6 +216,7 @@ What failure means: if `vesper-bind` is not found, the virtual environment is no
 | Do the steps once, with the exit code after each step | [getting-started.md](getting-started.md) |
 | See every receipt field, its type, and who writes it | [docs/receipt-v1.md](docs/receipt-v1.md) |
 | See the local-only rules and what a receipt leaves out | [SECURITY.md](SECURITY.md) |
+| Read intended use and report misuse | [RESPONSIBLE_USE.md](RESPONSIBLE_USE.md) |
 | See what changed | [CHANGELOG.md](CHANGELOG.md) |
 
 ## Related projects
