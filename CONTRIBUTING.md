@@ -79,7 +79,7 @@ What good looks like: pytest prints a line that ends in `passed` and exits 0.
 
 ## Sign off your commits
 
-Every commit needs a sign-off. The `-s` option adds it:
+Every commit needs a sign-off. This is required. An automatic check named `dco` runs on each pull request and fails if any commit in that pull request is missing one. The check looks only at the commits in the pull request, not at older history on `main`. The `-s` option adds the sign-off:
 
 ```bash
 git commit -s -m "fix: short description of the change"
@@ -106,6 +106,10 @@ If you forgot the sign-off:
 - On older commits in your branch, run `git rebase --signoff main`. This adds the sign-off to each of your commits since `main`.
 
 If you already pushed the branch, you will need to push again with `git push --force-with-lease`.
+
+### Cryptographic signatures (preferred, not required)
+
+A cryptographic signature is different from a sign-off. It is made with a GPG or SSH key, and GitHub shows it as a green **Verified** badge next to the commit. Cryptographically signed commits are preferred but not required. The `Signed-off-by` line above is still required either way. To set up signing, see GitHub's guide: [Signing commits](https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits).
 
 ## Open a pull request
 
