@@ -4,7 +4,7 @@
 
 ### Docs
 
-- Added [CONTRIBUTING.md](CONTRIBUTING.md), a step-by-step guide for contributors: setup, running the tests, branches, the required DCO sign-off, pull requests, and security reports. The README Docs table links to it.
+- Added [CONTRIBUTING.md](CONTRIBUTING.md), a step-by-step guide for contributors: setup, running the tests, branches, the required DCO sign-off, pull requests, and security reports. Also added [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), the Contributor Covenant 2.1 used by Dagz-Scaffold. The README Docs table links to both.
 - Added [RESPONSIBLE_USE.md](RESPONSIBLE_USE.md), [DISCLAIMER.md](DISCLAIMER.md), an authorized-use section in the README, and a reporting section in SECURITY.md (GitHub Advisories, and the backup email already used by the sister repos). These are statements of intent. They do not change the Apache License 2.0, and you remain free to use the software under that license.
 
 ---

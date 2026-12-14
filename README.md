@@ -219,6 +219,7 @@ What failure means: if `vesper-bind` is not found, the virtual environment is no
 | Read intended use and report misuse | [RESPONSIBLE_USE.md](RESPONSIBLE_USE.md) |
 | See what changed | [CHANGELOG.md](CHANGELOG.md) |
 | Help improve the project | [CONTRIBUTING.md](CONTRIBUTING.md) |
+| See the rules for how people treat each other | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) |
 
 ## Related projects
 

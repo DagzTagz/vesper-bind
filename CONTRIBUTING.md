@@ -133,4 +133,5 @@ Do not open a public issue for a security problem. Report it privately by follow
 - Contributions must be lawful and US-compliant.
 - Never commit secrets, keys, tokens, receipts, or personal or financial data. This includes receipts you made yourself, because they store file paths.
 - Be respectful of other people's time.
+- **Code of conduct:** everyone taking part in this project is expected to follow [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 - By contributing, you agree that your contribution is licensed under the Apache License 2.0, the same license as this repository. See [LICENSE](LICENSE).
